@@ -3,7 +3,7 @@
 
 package:
   name: r-survxai
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: survxai_{{ version }}.tar.gz
@@ -14,7 +14,7 @@ source:
 
 build:
   noarch: generic
-  number: 4
+  number: 5
   rpaths:
     - lib/R/lib/
     - lib/
